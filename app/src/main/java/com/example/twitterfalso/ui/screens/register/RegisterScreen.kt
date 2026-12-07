@@ -36,7 +36,7 @@ fun RegisterScreen(
 
 }
 
-@Preview(showSystemUi = true)
+@Preview
 @Composable
 fun RegisterScreenPreview() {
     RegisterScreen()
@@ -46,8 +46,9 @@ fun RegisterScreenPreview() {
 fun RegisterScreenContent(
     modifier: Modifier = Modifier
 ) {
+
     Box(
-        modifier = modifier.padding()
+        modifier = modifier
     ) {
         BackgroundImage()
         Column(
@@ -62,7 +63,5 @@ fun RegisterScreenContent(
             )
         }
     }
-
-
 
 }

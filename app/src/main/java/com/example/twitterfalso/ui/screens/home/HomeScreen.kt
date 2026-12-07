@@ -85,7 +85,7 @@ fun HomeScreen(
 }
 
 @Composable
-@Preview(showBackground = true, showSystemUi = true)
+@Preview(showBackground = true)
 fun BodyHomeScreenPreview() {
     BodyHomeScreen()
 }
